@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1117">
+  <meta name="description" content="Apresentação acadêmica de Física com simulações no Blender.">
+  <title>Apresentação de Física</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#slide-1" aria-label="Ir para a capa">
+      <span class="brand-mark" aria-hidden="true">∑</span>
+      <span>Apresentação<span class="brand-muted">. Física</span></span>
+    </a>
+    <nav class="page-nav" aria-label="Navegação da apresentação">
+      <button class="nav-link is-active" data-go="0" aria-current="page">Capa</button>
+      <button class="nav-link" data-go="1">Conteúdo</button>
+      <button class="nav-link" data-go="2">Referências</button>
+    </nav>
+    <div class="topbar-meta"><span class="status-dot"></span> Apresentação</div>
+  </header>
+
+  <main class="presentation" aria-live="polite">
+    <section class="slide slide-cover is-active" id="slide-1" aria-label="Capa">
+      <div class="cover-frame">
+        <div class="eyebrow"><span class="eyebrow-line"></span> TRABALHO ACADÊMICO · FÍSICA</div>
+        <div class="cover-placeholder" aria-hidden="true">01</div>
+        <div class="cover-bottom">
+          <div class="cover-rule"></div>
+          <p class="placeholder-label">CAPA — ESTRUTURA INICIAL</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide slide-content" id="slide-2" aria-label="Conteúdo" hidden>
+      <div class="section-heading">
+        <span class="section-index">02 / 03</span>
+        <span class="section-kicker">APRESENTAÇÃO</span>
+      </div>
+      <div class="empty-content">
+        <span class="empty-icon" aria-hidden="true">＋</span>
+        <p>Estrutura de conteúdo</p>
+        <span class="empty-caption">Esta página está reservada para o desenvolvimento do trabalho.</span>
+      </div>
+      <div class="slide-footer"><span>FÍSICA · SIMULAÇÕES</span><span>02</span></div>
+    </section>
+
+    <section class="slide slide-references" id="slide-3" aria-label="Referências bibliográficas" hidden>
+      <div class="section-heading">
+        <span class="section-index">03 / 03</span>
+        <span class="section-kicker">FONTES E CONSULTAS</span>
+      </div>
+      <div class="references-body">
+        <p class="reference-overline">REFERÊNCIAS BIBLIOGRÁFICAS</p>
+        <h1>Documentação</h1>
+        <article class="reference-entry">
+          <span class="reference-number">01</span>
+          <div>
+            <p class="reference-author">BLENDER FOUNDATION</p>
+            <h2>Blender 3.0 Reference Manual</h2>
+            <a href="https://docs.blender.org/manual/en/3.0/" target="_blank" rel="noopener noreferrer">https://docs.blender.org/manual/en/3.0/ <span aria-hidden="true">↗</span></a>
+            <p class="reference-note">Documentação oficial do Blender, versão 3.0.</p>
+          </div>
+        </article>
+      </div>
+      <div class="slide-footer"><span>REFERÊNCIAS</span><span>03</span></div>
+    </section>
+  </main>
+
+  <footer class="controls">
+    <div class="progress-track" aria-label="Progresso da apresentação"><span class="progress-value"></span></div>
+    <div class="controls-inner">
+      <span class="page-count"><strong class="current-page">01</strong><span class="count-divider">/</span>03</span>
+      <div class="arrow-controls">
+        <button class="arrow-button" id="previous" aria-label="Página anterior" disabled>←</button>
+        <button class="arrow-button" id="next" aria-label="Próxima página">→</button>
+      </div>
+      <span class="keyboard-hint">USE <kbd>←</kbd> <kbd>→</kbd> PARA NAVEGAR</span>
+    </div>
+  </footer>
+</body>
+</html>
