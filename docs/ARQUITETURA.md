@@ -18,7 +18,7 @@ A regra central é: **conteúdo pode mudar sem reescrever o comportamento; apar�
 
 - `.brand`: marca no canto esquerdo, com símbolo do Blender e identificação da apresentação.
 - `.page-nav`: navegação principal.
-- Cada botão usa `data-go` com índice iniciado em zero: capa = `0`, conteúdo = `1`, referências = `2`.
+- Cada botão usa `data-go` com índice iniciado em zero: capa = `0`, “O que é?” = `1`, diferenciais = `2`, animações = `3`, Física = `4`, gravidade = `5`, fluidos = `6`, fontes = `7`.
 - `.topbar-meta`: pequeno indicador de estado visual.
 
 ### Área dos slides (`.presentation`)
@@ -28,8 +28,13 @@ Cada página é um elemento `section.slide`. O JavaScript coleta todos os elemen
 | Slide | ID | Classes principais | Finalidade |
 |---|---|---|---|
 | Capa | `slide-1` | `.slide.slide-cover` | Abertura e identificação do trabalho. |
-| Conteúdo | `slide-2` | `.slide.slide-content` | Área reservada ao conteúdo acadêmico. |
-| Referências | `slide-3` | `.slide.slide-references` | Fontes bibliográficas consultadas. |
+| O que é? | `slide-2` | `.slide.slide-content` | Apresentação resumida do Blender. |
+| Diferenciais | `slide-3` | `.slide.slide-feature` | Características que distinguem o Blender. |
+| Animações | `slide-4` | `.slide.slide-feature` | Exemplos de filmes produzidos com Blender. |
+| Física | `slide-5` | `.slide.slide-feature` | Introdução aos recursos físicos nativos e à automação com Python. |
+| Gravidade e Rigid Body | `slide-6` | `.slide.slide-feature` | Configuração da gravidade e tipos de corpo rígido. |
+| Fluidos e campos | `slide-7` | `.slide.slide-feature` | Introdução às simulações de fluidos, tecido e campos de força. |
+| Referências | `slide-8` | `.slide.slide-references` | Fontes bibliográficas consultadas. |
 
 O slide inicial não tem o atributo `hidden`. Os demais começam com `hidden`. Durante a execução, `main.js` alterna esse atributo e a classe `.is-active`.
 
@@ -61,7 +66,7 @@ Atalhos implementados:
 | Home | Ir ao primeiro slide |
 | End | Ir ao último slide |
 
-A quantidade de slides é obtida dinamicamente por `slides.length`. Porém, os botões do menu superior, a numeração escrita no HTML e os textos de rodapé não são gerados automaticamente: devem ser atualizados manualmente se a quantidade de slides mudar.
+A quantidade de slides é obtida dinamicamente por `slides.length`. Porém, os botões do menu superior, a numeração escrita no HTML, a largura inicial da barra de progresso e os textos de rodapé não são gerados automaticamente: devem ser atualizados manualmente se a quantidade de slides mudar.
 
 ## 4. CSS: identidade visual e layout
 

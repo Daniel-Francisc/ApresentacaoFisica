@@ -30,6 +30,7 @@ Ao inserir conteúdo no `index.html`, preserve os elementos externos `section.sl
 ## Como trabalhar com slides
 
 - Um slide deve comunicar uma ideia principal.
+- Preserve a ordem dos slides conforme o usuário a determinar; não reorganize os assuntos por conta própria.
 - Prefira frases concisas, listas curtas e hierarquia clara.
 - Não transforme slides em páginas de texto corrido.
 - Quando o conteúdo for extenso, proponha uma divisão em slides em vez de reduzir a fonte ou apertar margens.
